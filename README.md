@@ -1,3 +1,5 @@
+![TV 概念图：影视库，浏览片库，收藏与播放](docs/assets/concept.webp)
+
 # NKG TV — Android preview
 
 在空仓库上独立实现的 Android 影视播放器预览。目标是 Android / iOS / PC；**当前已有 Android APK 和 Windows x64 EXE 预览，Windows 原生运行未验证；iOS 尚未实现或构建**。Rust 共享核心及 C ABI 可移植，并不等于三端已完成。
