@@ -1,1 +1,41 @@
-<resources><style name="AppTheme" parent="android:style/Theme.Material.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:colorAccent">#6EE7C2</item><item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">#0B1220</item><item name="android:navigationBarColor">#0B1220</item><item name="android:windowActionModeOverlay">true</item></style></resources>
+<resources>
+    <color name="accent">#FF975F</color>
+    <color name="paper">#EBEDF4</color>
+    <color name="muted">#9FA3B1</color>
+    <color name="ink">#201913</color>
+    <color name="glass">#B22C303C</color>
+    <color name="rim">#26FFFFFF</color>
+    <color name="charcoal">#17181D</color>
+
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:scrollbarSize">6dp</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scroll_thumb</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scroll_thumb</item>
+        <item name="android:scrollbarTrackVertical">@android:color/transparent</item>
+        <item name="android:scrollbarTrackHorizontal">@android:color/transparent</item>
+        <item name="android:textColorPrimary">@color/paper</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:colorBackground">@color/charcoal</item>
+        <item name="android:windowBackground">@drawable/wash</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/charcoal</item>
+        <item name="android:navigationBarColor">@color/charcoal</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:alertDialogTheme">@style/TvDialog</item>
+    </style>
+    <style name="TvDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:scrollbarSize">6dp</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scroll_thumb</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scroll_thumb</item>
+        <item name="android:scrollbarTrackVertical">@android:color/transparent</item>
+        <item name="android:scrollbarTrackHorizontal">@android:color/transparent</item>
+        <item name="android:textColorPrimary">@color/paper</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:windowBackground">@drawable/dialog_surface</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackgroundBlurRadius">16dp</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <corners android:radius="3dp" />
+            <solid android:color="#CCE6E8F0" />
+        </shape>
+    </item>
+    <item android:state_hovered="true">
+        <shape>
+            <corners android:radius="3dp" />
+            <solid android:color="#AAE6E8F0" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="3dp" />
+            <solid android:color="#66CFD3E0" />
+        </shape>
+    </item>
+</selector>

@@ -1,4 +1,42 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NKG TV</title><link rel="icon" type="image/png" href="icon.png"><link rel="stylesheet" href="style.css"></head><body>
-<aside><a class="brand" href="#home"><img src="icon.png" width="36" height="36" alt="">NKG<span>TV</span></a><div class="eyebrow">你的私人放映室</div><nav><button data-page="home" class="selected">▦　发现影片</button><button data-page="favorites">♡　我的收藏</button><button data-page="history">◷　继续观看</button><button data-page="sources">⚙　内容来源</button></nav><div class="aside-bottom"><span class="dot"></span> 本机收藏 · 无账号<br><small>WINDOWS PREVIEW / 0.1</small></div></aside>
-<main><header><div id="crumb">媒体库 / 发现</div><span class="badge">PREVIEW</span></header><section id="view" aria-live="polite"></section><footer>只观看你有权访问的内容。NKG 不提供或代理第三方影片。</footer></main>
-<dialog id="detail"><button id="closeDetail" class="close" aria-label="关闭">×</button><div id="detailContent"></div></dialog><div id="toast" role="status"></div><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NKG TV</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <a class="brand" href="#home"><img src="icon.png" width="28" height="28" alt="">NKG<span>TV</span></a>
+    <div class="eyebrow">你的私人放映室</div>
+    <nav aria-label="媒体库">
+      <button data-page="home" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>发现影片
+      </button>
+      <button data-page="favorites">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S2 14 2 8.5a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3C22 14 12 20 12 20Z"/></svg>我的收藏
+      </button>
+      <button data-page="history">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>继续观看
+      </button>
+      <button data-page="sources">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6m4 0h8M3 12h12m4 0h2M3 18h3m4 0h11"/><circle cx="11" cy="6" r="2"/><circle cx="17" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>内容来源
+      </button>
+    </nav>
+    <div class="aside-bottom"><span class="dot"></span> 本机收藏 · 无账号<br><small>WINDOWS PREVIEW / 0.1</small></div>
+  </aside>
+  <main>
+    <header><div id="crumb">媒体库 / 发现</div><span class="badge">PREVIEW</span></header>
+    <section id="view" aria-live="polite"></section>
+    <footer>只观看你有权访问的内容。NKG 不提供或代理第三方影片。</footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detailTitle">
+    <button id="closeDetail" class="close" aria-label="关闭">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
